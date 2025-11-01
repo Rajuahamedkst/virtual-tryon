@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 
@@ -21,7 +22,12 @@ export default function WardrobePage() {
         <div className="grid">
           {wardrobeItems.map((item, i) => (
             <div key={i} className="card">
-              <img src={item.image_url} alt={item.name} className="card-img" />
+              <Image src={item.image_url} 
+              alt={item.name}
+               className="card-img"
+               height={600}
+               width={600}
+               />
               <div className="card-body">
                 <h3>{item.name}</h3>
                 <p className="price">${item.price.toFixed(2)}</p>

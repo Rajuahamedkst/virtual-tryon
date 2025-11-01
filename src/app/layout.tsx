@@ -30,6 +30,7 @@ export default function RootLayout({
           <h2 className="logo">My Store</h2>
           <nav>
             <Link href="/" className="nav-link">Home</Link>
+            <Link href="/add-product" className="nav-link">Add Product</Link>
             <Link href="/cart" className="nav-link">Cart</Link>
             <Link href="/wardrobe" className="nav-link">Wardrobe</Link>
           </nav>

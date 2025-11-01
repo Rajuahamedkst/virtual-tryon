@@ -8,7 +8,7 @@ export default function Home() {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const res = await fetch("http://localhost:5235/api/products");
+        const res = await fetch("https://virtual-tryon-backend-omega.vercel.app/api/products");
         const data = await res.json();
         if (data.success && Array.isArray(data.products)) {
           setProducts(data.products);
